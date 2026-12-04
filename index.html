@@ -1,0 +1,1083 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EcoSphere | Environmental Science</title>
+
+    <!-- Connect CSS -->
+    <link rel="stylesheet" href="Webpage.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<header>
+    <a class="brand" href="#">
+        <span class="brand-mark">♧</span>
+        <span>
+            EcoSphere
+            <small>Learn. Protect. Sustain.</small>
+        </span>
+    </a>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#topics">Explore Topics</a>
+        <a href="#stories">Articles</a>
+        <a href="#action">Take Action</a>
+        <a href="#about">About Us</a>
+    </nav>
+
+    <div class="header-actions">
+        <button class="round" onclick="document.getElementById('topics').scrollIntoView()">☰</button>
+    </div>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+
+    <div class="hero-copy">
+
+        <div class="eyebrow">Understand Our Planet</div>
+
+        <h1>
+            Explore Earth.<br>
+            <span>Protect Our Future.</span>
+        </h1>
+
+        <p>
+            Discover the science behind our environment and learn
+            how small actions can create a healthier, more
+            sustainable world.
+        </p>
+
+        <button class="primary"
+            onclick="document.getElementById('topics').scrollIntoView({behavior:'smooth'})">
+            Start Exploring →
+        </button>
+
+    </div>
+
+    <!-- SEARCH BAR -->
+    <div class="searchbar">
+
+        <div>
+            <label>What interests you?</label>
+            <input
+                id="topicSearch"
+                type="search"
+                placeholder="Search environmental topics">
+        </div>
+
+        <div>
+            <label>Study Area</label>
+            <select id="areaSelect">
+                <option value="all">All study areas</option>
+                <option>Climate</option>
+                <option>Biodiversity</option>
+                <option>Oceans</option>
+                <option>Forests</option>
+            </select>
+        </div>
+
+        <div>
+            <label>Learning Level</label>
+            <select id="levelSelect">
+                <option>All levels</option>
+                <option>Beginner</option>
+                <option>Intermediate</option>
+            </select>
+        </div>
+
+        <button onclick="filterTopics()">Explore ⌕</button>
+
+    </div>
+</section>
+
+<main>
+
+    <!-- BENEFITS -->
+    <section class="benefits">
+
+        <div class="benefit">
+            <span class="ico">♧</span>
+            <div>
+                <b>Science-Based Learning</b>
+                <small>Understand the facts behind nature</small>
+            </div>
+        </div>
+
+        <div class="benefit">
+            <span class="ico">♧</span>
+            <div>
+                <b>Explore Our Planet</b>
+                <small>Discover ecosystems around the world</small>
+            </div>
+        </div>
+
+        <div class="benefit">
+            <span class="ico">♡</span>
+            <div>
+                <b>Practical Solutions</b>
+                <small>Turn knowledge into positive action</small>
+            </div>
+        </div>
+
+        <div class="benefit">
+            <span class="ico">◎</span>
+            <div>
+                <b>A Greener Tomorrow</b>
+                <small>Build habits for a better future</small>
+            </div>
+        </div>
+
+    </section>
+
+    <!-- ENVIRONMENTAL TOPICS -->
+   
+<!-- ENVIRONMENTAL TOPICS -->
+<div class="section-head" id="topics">
+    <h2>Explore Environmental Topics 🌿</h2>
+    <a href="#topics">View All Topics →</a>
+</div>
+
+<section class="cards" id="topicCards">
+
+    <!-- CLIMATE CHANGE -->
+    <article class="topic-card"
+        data-category="Climate"
+        data-title="Climate Change"
+        onclick="openTopic(this)"
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openTopic(this)}"
+        tabindex="0"
+        role="button">
+
+        <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=700&q=85"
+            alt="Mountain landscape">
+
+        <span class="rating">✦ Featured</span>
+
+        <div class="card-copy">
+            <b>Climate Change</b>
+            <small>Causes, impacts & solutions</small>
+        </div>
+    </article>
+
+
+    <!-- OCEAN CONSERVATION -->
+    <article class="topic-card"
+        data-category="Oceans"
+        data-title="Ocean Conservation"
+        onclick="openTopic(this)"
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openTopic(this)}"
+        tabindex="0"
+        role="button">
+
+        <img src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=700&q=85"
+            alt="Ocean waves">
+
+        <span class="rating">✦ Explore</span>
+
+        <div class="card-copy">
+            <b>Ocean Conservation</b>
+            <small>Protecting marine ecosystems</small>
+        </div>
+    </article>
+
+
+    <!-- BIODIVERSITY -->
+    <article class="topic-card"
+        data-category="Biodiversity"
+        data-title="Biodiversity"
+        onclick="openTopic(this)"
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openTopic(this)}"
+        tabindex="0"
+        role="button">
+
+        <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=700&q=85"
+            alt="Green forest">
+
+        <span class="rating">✦ Explore</span>
+
+        <div class="card-copy">
+            <b>Biodiversity</b>
+            <small>Life and ecosystems on Earth</small>
+        </div>
+    </article>
+
+
+    <!-- FOREST PROTECTION -->
+    <article class="topic-card"
+        data-category="Forests"
+        data-title="Forest Protection"
+        onclick="openTopic(this)"
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openTopic(this)}"
+        tabindex="0"
+        role="button">
+
+        <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?auto=format&fit=crop&w=700&q=85"
+            alt="Forest trees">
+
+        <span class="rating">✦ Explore</span>
+
+        <div class="card-copy">
+            <b>Forest Protection</b>
+            <small>Forests, wildlife & restoration</small>
+        </div>
+    </article>
+
+</section>
+
+
+<!-- TOPIC INFORMATION POPUP -->
+<div class="topic-modal" id="topicModal">
+
+    <div class="modal-content">
+
+        <button class="close-modal"
+            onclick="closeTopic()">
+            &times;
+        </button>
+
+        <img id="modalImage" src="" alt="Environmental topic">
+
+        <div class="modal-body">
+
+            <span class="eyebrow">ENVIRONMENTAL SCIENCE</span>
+
+            <h2 id="modalTitle">Topic Title</h2>
+
+            <div id="modalDescription"></div>
+
+            <button class="primary" onclick="closeTopic()">
+                Back to Topics →
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <!-- CATEGORIES -->
+    <section class="categories">
+
+        <button class="category active"
+            data-filter="all"
+            onclick="chooseCategory(this)">
+            <span>🌎</span> All Topics
+        </button>
+
+        <button class="category"
+            data-filter="Climate"
+            onclick="chooseCategory(this)">
+            <span>☀️</span> Climate
+        </button>
+
+        <button class="category"
+            data-filter="Oceans"
+            onclick="chooseCategory(this)">
+            <span>🌊</span> Oceans
+        </button>
+
+        <button class="category"
+            data-filter="Biodiversity"
+            onclick="chooseCategory(this)">
+            <span>🦋</span> Wildlife
+        </button>
+
+        <button class="category"
+            data-filter="Forests"
+            onclick="chooseCategory(this)">
+            <span>🌳</span> Forests
+        </button>
+
+        <button class="category"
+            data-filter="all"
+            onclick="document.getElementById('action').scrollIntoView({behavior:'smooth'})">
+            <span>♻️</span> Sustainability
+        </button>
+
+    </section>
+
+ 
+<!-- ENVIRONMENTAL STORIES -->
+<section class="stories" id="stories">
+
+    <div class="stories-intro">
+
+        <div class="eyebrow">Keep Discovering</div>
+
+        <h2>Environmental Stories & Insights</h2>
+
+        <p>
+            Read simple guides, explore current environmental
+            challenges, and find ideas that can make a difference
+            in your community.
+        </p>
+
+        <button class="dark-btn" onclick="openAllArticles()">
+            Read Latest Articles →
+        </button>
+
+    </div>
+
+
+    <!-- ARTICLE 1 -->
+    <article class="story-card"
+        onclick="openStory(this)"
+        tabindex="0"
+        role="button"
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openStory(this)}"
+        data-title="Why Biodiversity Matters"
+        data-article="biodiversity">
+
+        <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?auto=format&fit=crop&w=700&q=85"
+            alt="Wildlife in forest">
+
+        <div>
+            <b>Why Biodiversity Matters</b>
+            <small>5 min read · Ecosystems</small>
+            <span class="read-more">Read Article →</span>
+        </div>
+
+    </article>
+
+
+    <!-- ARTICLE 2 -->
+    <article class="story-card"
+        onclick="openStory(this)"
+        tabindex="0"
+        role="button"
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openStory(this)}"
+        data-title="Simple Ways to Live Sustainably"
+        data-article="sustainability">
+
+        <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85"
+            alt="Green mountain valley">
+
+        <div>
+            <b>Simple Ways to Live Sustainably</b>
+            <small>4 min read · Everyday Action</small>
+            <span class="read-more">Read Article →</span>
+        </div>
+
+    </article>
+
+</section>
+
+
+<!-- ENVIRONMENTAL ACTION BANNER -->
+<section class="banner" id="action">
+
+    <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?auto=format&fit=crop&w=1000&q=90"
+        alt="Beautiful natural landscape">
+
+    <div class="banner-copy">
+
+        <div class="eyebrow">Small Steps. Big Impact.</div>
+
+        <h2>
+            Be Part of the<br>
+            Change We Need.
+        </h2>
+
+        <p>
+            Save energy, reduce waste, protect local habitats,
+            and inspire others. A sustainable future starts
+            with what we do today.
+        </p>
+
+        <button class="primary" onclick="openActionGuide()">
+            Discover Ways to Help →
+        </button>
+
+    </div>
+
+</section>
+
+
+    <!-- STATISTICS -->
+    <section class="stats" id="about">
+<div class="stat">
+    <span >🌳</span>
+    <div>
+        <b>Protect Nature</b>
+        <small>Save Our Environment</small>
+    </div>
+</div>
+
+<div class="stat">
+    <span">🌍</span>
+    <div>
+        <b>Our Planet</b>
+        <small>Our Home</small>
+    </div>
+</div>
+
+        <div class="stat">
+            <span>♻️</span>
+            <div>
+                <b>Act Today</b>
+                <small>Make a Difference</small>
+            </div>
+        </div>
+
+        <div class="stat">
+            <span>🤝</span>
+            <div>
+                <b>One Future</b>
+                <small>Work Together</small>
+            </div>
+        </div>
+
+    </section>
+
+</main>
+
+<!-- FOOTER -->
+<footer>
+
+    <div class="footer-brand">
+
+        <a class="brand" href="#">
+            <span class="brand-mark">♧</span>
+            <span>
+                EcoSphere
+                <small>Learn. Protect. Sustain.</small>
+            </span>
+        </a>
+
+        <p>
+            Making environmental science easier to understand
+            and encouraging everyone to care for our planet.
+        </p>
+
+    </div>
+
+    <div>
+        <h4>Explore</h4>
+        <a href="#topics">Climate Change</a>
+        <a href="#topics">Biodiversity</a>
+        <a href="#topics">Oceans</a>
+        <a href="#topics">Forests</a>
+    </div>
+
+    <div>
+        <h4>Resources</h4>
+        <a href="#stories">Articles</a>
+        <a href="#stories">Learning Guides</a>
+        <a href="#action">Take Action</a>
+        <a href="#about">About EcoSphere</a>
+    </div>
+
+    <div>
+        <h4>Get Involved</h4>
+        <a href="#action">Reduce Waste</a>
+        <a href="#action">Save Energy</a>
+        <a href="#action">Plant Native Trees</a>
+        <a href="#action">Protect Wildlife</a>
+    </div>
+
+</footer>
+
+<div class="copyright">
+    © 2026 EcoSphere. Learn today for a greener tomorrow.
+</div>
+
+<!-- Connect JavaScript -->
+<script>
+
+
+// ACTIVE CATEGORY
+let activeFilter = 'all';
+
+// FILTER ENVIRONMENTAL TOPICS
+function applyFilters() {
+
+    const query = document
+        .getElementById('topicSearch')
+        .value
+        .toLowerCase()
+        .trim();
+
+    const area = document.getElementById('areaSelect').value;
+
+    let shown = 0;
+
+    // GET ALL TOPIC CARDS
+    document.querySelectorAll('.topic-card').forEach(card => {
+
+        const category = card.dataset.category;
+
+        // CHECK CATEGORY
+        const matchesCategory =
+            activeFilter === 'all' ||
+            category === activeFilter;
+
+        // CHECK STUDY AREA
+        const matchesArea =
+            area === 'all' ||
+            category === area;
+
+        // CHECK SEARCH TEXT
+        const matchesText =
+            card.dataset.title.toLowerCase().includes(query) ||
+            card.innerText.toLowerCase().includes(query);
+
+        // SHOW OR HIDE CARD
+        card.style.display =
+            matchesCategory && matchesArea && matchesText
+                ? 'block'
+                : 'none';
+
+        if (card.style.display !== 'none') {
+            shown++;
+        }
+
+    });
+
+    // DISPLAY MESSAGE IF NO RESULTS
+    let empty = document.querySelector('.empty');
+
+    if (!shown && !empty) {
+
+        empty = document.createElement('div');
+
+        empty.className = 'empty';
+
+        empty.textContent =
+            'No topics found. Try another search.';
+
+        document
+            .getElementById('topicCards')
+            .appendChild(empty);
+
+    }
+
+    // REMOVE MESSAGE WHEN RESULTS ARE AVAILABLE
+    if (shown && empty) {
+        empty.remove();
+    }
+
+}
+
+// EXPLORE BUTTON
+function filterTopics() {
+
+    applyFilters();
+
+    document
+        .getElementById('topics')
+        .scrollIntoView({
+            behavior: 'smooth'
+        });
+
+}
+
+// CATEGORY BUTTONS
+function chooseCategory(button) {
+
+    // REMOVE ACTIVE CLASS FROM ALL BUTTONS
+    document.querySelectorAll('.category').forEach(b => {
+        b.classList.remove('active');
+    });
+
+    // ADD ACTIVE CLASS TO SELECTED BUTTON
+    button.classList.add('active');
+
+    // UPDATE ACTIVE FILTER
+    activeFilter = button.dataset.filter;
+
+    // APPLY FILTER
+    applyFilters();
+
+}
+
+// SEARCH INPUT
+document
+    .getElementById('topicSearch')
+    .addEventListener('input', applyFilters);
+
+// STUDY AREA SELECT
+document
+    .getElementById('areaSelect')
+    .addEventListener('change', applyFilters);
+
+
+// OPEN ENVIRONMENTAL TOPIC
+function openTopic(card) {
+
+    const title = card.dataset.title;
+
+    const image = card.querySelector('img').src;
+
+    const modal = document.getElementById('topicModal');
+
+    const modalImage = document.getElementById('modalImage');
+
+    const modalTitle = document.getElementById('modalTitle');
+
+    const modalDescription =
+        document.getElementById('modalDescription');
+
+    // SET IMAGE AND TITLE
+    modalImage.src = image;
+    modalImage.alt = title;
+    modalTitle.textContent = title;
+
+    // ENVIRONMENTAL TOPIC INFORMATION
+    const topics = {
+
+        "Climate Change": `
+            <p>
+                Climate change refers to long-term changes in
+                Earth's temperature and weather patterns.
+                It is mainly caused by human activities such
+                as burning fossil fuels and cutting down trees.
+            </p>
+
+            <h3>Causes of Climate Change</h3>
+            <ul>
+                <li>Burning coal, oil, and natural gas.</li>
+                <li>Deforestation and destruction of forests.</li>
+                <li>Pollution from factories and vehicles.</li>
+                <li>Increasing greenhouse gas emissions.</li>
+            </ul>
+
+            <h3>Effects on the Environment</h3>
+            <ul>
+                <li>Rising global temperatures.</li>
+                <li>Melting glaciers and rising sea levels.</li>
+                <li>Stronger heat waves and extreme weather.</li>
+                <li>Damage to natural habitats.</li>
+            </ul>
+
+            <h3>How Can We Help?</h3>
+            <ul>
+                <li>Save electricity and use less energy.</li>
+                <li>Plant and protect trees.</li>
+                <li>Use public transportation when possible.</li>
+                <li>Reduce waste and recycle materials.</li>
+            </ul>
+        `,
+
+        "Ocean Conservation": `
+            <p>
+                Ocean conservation is the protection of oceans
+                and marine life. Oceans are important because
+                they provide food, support marine ecosystems,
+                and help regulate Earth's climate.
+            </p>
+
+            <h3>Major Threats to Oceans</h3>
+            <ul>
+                <li>Plastic pollution and marine litter.</li>
+                <li>Overfishing and illegal fishing.</li>
+                <li>Oil spills and chemical pollution.</li>
+                <li>Coral reef destruction.</li>
+            </ul>
+
+            <h3>Why Is Ocean Conservation Important?</h3>
+            <ul>
+                <li>Protects fish and other marine animals.</li>
+                <li>Maintains healthy marine ecosystems.</li>
+                <li>Supports fishing and coastal communities.</li>
+                <li>Helps maintain the balance of nature.</li>
+            </ul>
+
+            <h3>How Can We Help?</h3>
+            <ul>
+                <li>Avoid single-use plastics.</li>
+                <li>Dispose of garbage properly.</li>
+                <li>Participate in coastal cleanups.</li>
+                <li>Support marine protected areas.</li>
+            </ul>
+        `,
+
+        "Biodiversity": `
+            <p>
+                Biodiversity refers to the variety of living
+                things found on Earth, including plants,
+                animals, fungi, and microorganisms.
+                It helps maintain balanced and healthy
+                ecosystems.
+            </p>
+
+            <h3>Threats to Biodiversity</h3>
+            <ul>
+                <li>Habitat destruction and deforestation.</li>
+                <li>Climate change.</li>
+                <li>Pollution and waste.</li>
+                <li>Illegal hunting and wildlife trade.</li>
+            </ul>
+
+            <h3>Why Is Biodiversity Important?</h3>
+            <ul>
+                <li>Provides food and natural resources.</li>
+                <li>Supports healthy ecosystems.</li>
+                <li>Helps plants and animals survive.</li>
+                <li>Maintains the balance of nature.</li>
+            </ul>
+
+            <h3>How Can We Help?</h3>
+            <ul>
+                <li>Protect wildlife and their habitats.</li>
+                <li>Plant native trees and plants.</li>
+                <li>Avoid buying products made from endangered species.</li>
+                <li>Support conservation programs.</li>
+            </ul>
+        `,
+
+        "Forest Protection": `
+            <p>
+                Forest protection means taking care of forests
+                and preventing activities that destroy them.
+                Forests provide homes for wildlife, clean air,
+                and important natural resources.
+            </p>
+
+            <h3>Major Threats to Forests</h3>
+            <ul>
+                <li>Illegal logging and deforestation.</li>
+                <li>Forest fires.</li>
+                <li>Land conversion for agriculture.</li>
+                <li>Mining and human activities.</li>
+            </ul>
+
+            <h3>Why Are Forests Important?</h3>
+            <ul>
+                <li>Absorb carbon dioxide from the atmosphere.</li>
+                <li>Provide habitats for wildlife.</li>
+                <li>Help prevent soil erosion.</li>
+                <li>Protect water sources and biodiversity.</li>
+            </ul>
+
+            <h3>How Can We Help?</h3>
+            <ul>
+                <li>Plant trees and protect existing forests.</li>
+                <li>Reduce paper waste.</li>
+                <li>Report illegal logging activities.</li>
+                <li>Support forest conservation programs.</li>
+            </ul>
+        `
+
+    };
+
+    // DISPLAY INFORMATION
+    modalDescription.innerHTML = topics[title] || `
+        <p>Information about this topic is not available yet.</p>
+    `;
+
+    // SHOW POPUP
+    modal.classList.add('show');
+
+    // PREVENT BACKGROUND SCROLLING
+    document.body.style.overflow = 'hidden';
+
+}
+
+
+// CLOSE ENVIRONMENTAL TOPIC
+function closeTopic() {
+
+    const modal = document.getElementById('topicModal');
+
+    modal.classList.remove('show');
+
+    document.body.style.overflow = '';
+
+}
+
+
+// CLOSE WHEN CLICKING OUTSIDE THE POPUP
+document.getElementById('topicModal')
+    .addEventListener('click', function(event) {
+
+        if (event.target === this) {
+            closeTopic();
+        }
+
+    });
+
+
+// CLOSE USING ESCAPE KEY
+document.addEventListener('keydown', function(event) {
+
+    if (event.key === 'Escape') {
+        closeTopic();
+    }
+
+});
+
+
+// ENVIRONMENTAL ARTICLES INFORMATION
+
+const articles = {
+
+    biodiversity: `
+        <p class="article-intro">
+            Biodiversity refers to the variety of life on Earth,
+            including plants, animals, and microorganisms.
+            Every living thing has an important role in maintaining
+            a healthy and balanced environment.
+        </p>
+
+        <h3>Why Does Biodiversity Matter?</h3>
+
+        <p>
+            Biodiversity provides many things that humans and
+            other living organisms need to survive. It gives us
+            food, clean water, medicine, and natural resources.
+            It also helps keep ecosystems healthy.
+        </p>
+
+        <h3>Threats to Biodiversity</h3>
+
+        <ul>
+            <li>Deforestation and habitat destruction.</li>
+            <li>Climate change and global warming.</li>
+            <li>Pollution of land, water, and air.</li>
+            <li>Illegal hunting and wildlife trading.</li>
+            <li>Destruction of natural ecosystems.</li>
+        </ul>
+
+        <h3>How Can We Protect Biodiversity?</h3>
+
+        <ul>
+            <li>Plant trees and protect natural habitats.</li>
+            <li>Avoid harming wild animals.</li>
+            <li>Reduce pollution and waste.</li>
+            <li>Support wildlife conservation programs.</li>
+            <li>Keep rivers, forests, and oceans clean.</li>
+        </ul>
+
+        <div class="article-note">
+            <p>
+                <b>Remember:</b> Every plant and animal is part
+                of our ecosystem. Protecting biodiversity means
+                protecting life on Earth.
+            </p>
+        </div>
+    `,
+
+    sustainability: `
+        <p class="article-intro">
+            Sustainable living means making choices that help
+            protect the environment and conserve natural resources
+            for future generations.
+        </p>
+
+        <h3>1. Reduce, Reuse, and Recycle</h3>
+
+        <p>
+            Avoid unnecessary waste. Reuse materials whenever
+            possible and separate recyclable items properly.
+        </p>
+
+        <h3>2. Save Water</h3>
+
+        <p>
+            Turn off faucets when not in use, repair water leaks,
+            and avoid wasting clean water.
+        </p>
+
+        <h3>3. Save Electricity</h3>
+
+        <p>
+            Turn off lights and appliances when they are not
+            needed. Use energy-efficient appliances when possible.
+        </p>
+
+        <h3>4. Avoid Single-Use Plastics</h3>
+
+        <p>
+            Bring reusable bags, water bottles, and food containers
+            instead of using disposable plastics.
+        </p>
+
+        <h3>5. Plant and Protect Trees</h3>
+
+        <p>
+            Trees provide oxygen, absorb carbon dioxide, and
+            give shelter to many animals. Help protect existing
+            forests and plant suitable native trees.
+        </p>
+
+        <h3>6. Choose Environment-Friendly Transportation</h3>
+
+        <p>
+            Walk, ride a bicycle, or use public transportation
+            when possible to reduce pollution.
+        </p>
+
+        <div class="article-note">
+            <p>
+                <b>Remember:</b> You do not need to make big
+                changes immediately. Start with small habits
+                and practice them every day.
+            </p>
+        </div>
+    `
+
+};
+
+
+// OPEN AN ENVIRONMENTAL ARTICLE
+
+function openStory(card) {
+
+    const articleType = card.dataset.article;
+
+    const title = card.dataset.title;
+
+    const image = card.querySelector('img').src;
+
+    const modal = document.getElementById('topicModal');
+
+    // SET ARTICLE IMAGE
+    document.getElementById('modalImage').src = image;
+
+    // SET ARTICLE TITLE
+    document.getElementById('modalTitle').textContent = title;
+
+    // DISPLAY ARTICLE INFORMATION
+    document.getElementById('modalDescription').innerHTML =
+        articles[articleType];
+
+    // SHOW MODAL
+    modal.classList.add('show');
+
+    document.body.style.overflow = 'hidden';
+
+}
+
+
+// OPEN ALL LATEST ARTICLES
+
+function openAllArticles() {
+
+    const modal = document.getElementById('topicModal');
+
+    const firstImage = document.querySelector(
+        '[data-article="biodiversity"] img'
+    ).src;
+
+    document.getElementById('modalImage').src = firstImage;
+
+    document.getElementById('modalTitle').textContent =
+        'Environmental Stories & Insights';
+
+    document.getElementById('modalDescription').innerHTML = `
+
+        <p class="article-intro">
+            Explore our latest environmental articles and
+            discover simple ways to understand and protect
+            our planet.
+        </p>
+
+        <h3>1. Why Biodiversity Matters</h3>
+
+        ${articles.biodiversity}
+
+        <hr>
+
+        <h3>2. Simple Ways to Live Sustainably</h3>
+
+        ${articles.sustainability}
+
+    `;
+
+    modal.classList.add('show');
+
+    document.body.style.overflow = 'hidden';
+
+}
+
+
+// OPEN ENVIRONMENTAL ACTION GUIDE
+
+function openActionGuide() {
+
+    const modal = document.getElementById('topicModal');
+
+    const bannerImage = document.querySelector(
+        '.banner img'
+    ).src;
+
+    document.getElementById('modalImage').src = bannerImage;
+
+    document.getElementById('modalTitle').textContent =
+        'Be Part of the Change We Need';
+
+    document.getElementById('modalDescription').innerHTML = `
+
+        <p class="article-intro">
+            Protecting our environment starts with simple
+            actions. Everyone can contribute to creating
+            a cleaner and healthier planet.
+        </p>
+
+        <h3>🌳 Protect Our Forests</h3>
+
+        <ul>
+            <li>Plant trees in suitable areas.</li>
+            <li>Avoid wasting paper.</li>
+            <li>Help prevent illegal logging.</li>
+        </ul>
+
+        <h3>♻️ Reduce Waste</h3>
+
+        <ul>
+            <li>Practice reducing, reusing, and recycling.</li>
+            <li>Avoid disposable plastics.</li>
+            <li>Dispose of garbage properly.</li>
+        </ul>
+
+        <h3>💧 Save Water</h3>
+
+        <ul>
+            <li>Turn off faucets when not in use.</li>
+            <li>Prevent water pollution.</li>
+            <li>Keep rivers and waterways clean.</li>
+        </ul>
+
+        <h3>⚡ Save Energy</h3>
+
+        <ul>
+            <li>Turn off unused lights.</li>
+            <li>Unplug unused appliances.</li>
+            <li>Use natural light whenever possible.</li>
+        </ul>
+
+        <h3>🐾 Protect Wildlife</h3>
+
+        <ul>
+            <li>Respect animals in their natural habitats.</li>
+            <li>Never participate in illegal wildlife trading.</li>
+            <li>Support wildlife protection programs.</li>
+        </ul>
+
+        <div class="article-note">
+            <p>
+                <b>Our Mission:</b> Small actions from many
+                people can create a big positive impact.
+                Start today and encourage others to do the same!
+            </p>
+        </div>
+
+    `;
+
+    modal.classList.add('show');
+
+    document.body.style.overflow = 'hidden';
+
+}
+
+
+</script>
+
+</body>
+</html>
